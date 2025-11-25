@@ -105,4 +105,26 @@
 
 ## 11. How to kill/disconnect RMAN Backup session?
 ## Ans:
-<img width="1362" height="237" alt="image" src="https://github.com/user-attachments/assets/d2022572-6fe0-4841-aaf8-5f2dc8e577a5" />
+## First way:
+<img width="1292" height="222" alt="image" src="https://github.com/user-attachments/assets/aaed2009-1443-4583-95b1-0faf53c0abb7" />
+
+<img width="828" height="143" alt="image" src="https://github.com/user-attachments/assets/2215a032-a593-4b86-bccf-2da625d43a8a" />
+
+<img width="1276" height="202" alt="image" src="https://github.com/user-attachments/assets/953c1f99-88b0-4cdf-b6bf-5f6b012e03ce" />
+
+## To verify, the rman stops with error message
+<img width="1578" height="783" alt="image" src="https://github.com/user-attachments/assets/3e27422e-f279-47c9-89df-54d2b0cec6d1" />
+
+## Second way:
+<img width="997" height="442" alt="image" src="https://github.com/user-attachments/assets/799817a7-ab27-498a-aa37-f5b67ed66eb9" />
+
+<img width="1045" height="72" alt="image" src="https://github.com/user-attachments/assets/dead991c-749f-420f-a979-19eb1520cc3f" />
+
+<img width="692" height="23" alt="image" src="https://github.com/user-attachments/assets/29e36147-68b5-4606-9075-073382ab9de4" />
+
+## To verify, as RMAN ended and SQL prompt starts
+<img width="1123" height="698" alt="image" src="https://github.com/user-attachments/assets/15f7876c-807a-4620-9b2c-f6ff9931b85f" />
+
+## 12. How to backup controlfile to trace?
+## Ans:
+<img width="807" height="147" alt="image" src="https://github.com/user-attachments/assets/22b431a8-513e-4788-9264-8686e0a9b2c8" />
